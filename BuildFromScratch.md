@@ -1,5 +1,5 @@
 
-# Singularity Example
+# Singularity build from Sandbox
 
 
 The following tutorial will involve the creation of a container for the STAR (RNA-Seq) aligner. 

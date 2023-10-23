@@ -1,4 +1,4 @@
-# Singularity Containers
+# Singularity Introduction
 
 
 Singularity is an open source container platform designed to be simple, fast, and secure. Unlike Docker containers which requires root privileges to run containers, Singularity is designed for ease-of-use on shared multiuser systems and in high performance computing (HPC) environments.

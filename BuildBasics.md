@@ -1,4 +1,4 @@
-# Building Singularity Containers
+# Singularity Build Basics
 
 
 Documentation: https://docs.sylabs.io/guides/latest/user-guide/build_a_container.html 
